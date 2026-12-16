@@ -13,7 +13,7 @@
 
 ## Установка и запуск
 
-Окружение — Windows, Docker Desktop, Node.js 22.22.0, npm 10.9.4, Playwright 1.65.1 и Chromium.
+Окружение — Windows, Docker Desktop, Node.js 22.22.0, npm 10.9.4, Playwright.
 
 1. Запустите Docker Desktop и выполните в PowerShell команду для Juice Shop 20.5.0. Оставьте контейнер запущенным и убедитесь, что каталог открывается на `http://localhost:3000`.
 
