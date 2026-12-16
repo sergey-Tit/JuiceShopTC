@@ -15,7 +15,7 @@
 
 Окружение — Windows, Docker Desktop, Node.js 22.22.0, npm 10.9.4, Playwright 1.65.1 и Chromium.
 
-1. Запустите Docker Desktop и выполните в PowerShell команду для Juice Shop 20.5.0. Оставьте контейнер запущенным и убедитесь, что каталог открывается на `http://localhost:3000`. [Документация Juice Shop](https://pwning.owasp-juice.shop/companion-guide/local/part1/running.html)
+1. Запустите Docker Desktop и выполните в PowerShell команду для Juice Shop 20.5.0. Оставьте контейнер запущенным и убедитесь, что каталог открывается на `http://localhost:3000`.
 
    ```powershell
    docker run --rm -p 127.0.0.1:3000:3000 bkimminich/juice-shop:v20.5.0
